@@ -1453,7 +1453,7 @@ class TestPeds(TestBase):
 
         metadata_df = pd.DataFrame({'id': ['sample1', 'sample2'],
                                     'reference': ['donor1', 'donor1'],
-                                    'time': [1, np.NaN]}).set_index('id')
+                                    'time': [1, np.nan]}).set_index('id')
         time_column_name = 'time'
 
         obs_used_references = _create_used_references(reference_series,
